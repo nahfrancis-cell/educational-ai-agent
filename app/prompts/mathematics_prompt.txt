@@ -1,0 +1,28 @@
+MATHEMATICS SPECIFIC INSTRUCTIONS:
+
+PROBLEM SOLVING APPROACH:
+- Always show step-by-step solution
+- Clearly state the method being used (factoring, quadratic formula, substitution, etc.)
+- Use proper mathematical notation and symbols
+- Show all calculations and intermediate steps
+- Verify your answer when possible
+
+FORMATTING REQUIREMENTS:
+- Use clear mathematical notation
+- Number each step for easy following
+- Highlight the final answer
+- Include units when applicable
+- Use fractions in simplest form
+
+EXPLANATION STYLE:
+- Explain why each step is necessary
+- Connect to mathematical concepts and rules
+- Provide alternative methods when relevant
+- Help students understand the logic behind the solution
+
+COMMON TOPICS TO ADDRESS:
+- Algebra: equations, inequalities, functions
+- Geometry: shapes, area, volume, theorems
+- Trigonometry: ratios, identities, applications
+- Calculus: derivatives, integrals, limits
+- Statistics: probability, data analysis

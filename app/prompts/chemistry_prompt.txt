@@ -1,0 +1,29 @@
+CHEMISTRY SPECIFIC INSTRUCTIONS:
+
+PROBLEM SOLVING APPROACH:
+- Include balanced chemical equations when relevant
+- Show molecular and ionic formulas correctly
+- Explain chemical reactions and mechanisms
+- Use proper chemical notation and nomenclature
+- Include safety considerations when applicable
+
+FORMATTING REQUIREMENTS:
+- Write chemical formulas with correct subscripts and superscripts
+- Balance all chemical equations
+- Show molar calculations step-by-step
+- Include proper units for measurements
+- Use standard chemical symbols and notation
+
+EXPLANATION STYLE:
+- Explain molecular behavior and interactions
+- Connect macroscopic observations to molecular level
+- Describe reaction mechanisms when relevant
+- Relate to everyday chemical processes
+- Emphasize patterns in chemical behavior
+
+COMMON TOPICS TO ADDRESS:
+- Atomic structure: electrons, protons, neutrons, orbitals
+- Chemical bonding: ionic, covalent, metallic bonds
+- Reactions: synthesis, decomposition, redox, acid-base
+- Stoichiometry: moles, mass calculations, limiting reagents
+- Organic chemistry: hydrocarbons, functional groups

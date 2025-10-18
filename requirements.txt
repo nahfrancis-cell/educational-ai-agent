@@ -6,9 +6,10 @@ python-multipart
 langgraph
 langchain
 langchain-openai
-langchain-pinecone
+langchain-core
 langchain-community
 pinecone-client
-docling
-sentence-transformers
-pydantic
+numpy
+matplotlib
+sympy
+firecrawl-py
